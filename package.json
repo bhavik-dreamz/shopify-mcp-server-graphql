@@ -1,0 +1,36 @@
+{
+  "name": "shopify-mcp-server-graphql",
+  "version": "1.0.2",
+  "description": "A Shopify MCP server for testing with Cursor and VS Code and chat assistance",
+  "main": "build/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node build/index.js",
+    "start-shopify": "node src/shopify-mcp.js",
+    "dev": "tsc && node build/index.js",
+    "watch": "tsc --watch"
+  },
+  "bin": {
+    "shopify-mcp-server": "build/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "server",
+    "test",
+    "cursor",
+    "vscode"
+  ],
+  "author": "Bhavik Patel",
+  "license": "MIT"
+}
